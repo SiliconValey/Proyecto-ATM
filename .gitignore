@@ -1,2 +1,9 @@
 # Created by venv; see https://docs.python.org/3/library/venv.html
-
+# Ignorar dependencias y archivos grandes
+Lib/
+Lib/site-packages/
+*.dll
+*.pak
+*.so
+*.dylib
+*.exe
