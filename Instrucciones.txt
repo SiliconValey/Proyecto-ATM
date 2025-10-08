@@ -1,0 +1,15 @@
+#Pasos para compilar diseño UI y Rescursos.
+Primero debemos compilar por terminal el archivo UI
+
+pyside6-uic cajero_atm.ui -o cajero_atm_ui.py
+
+#Despues compilo el recurso, como imagenes e iconos.
+
+pyside6-rcc imagenes/MainImage.qrc -o imagenes/MainImage_rc.py
+
+Una vez terminemos de compilar asegurarnos de importar todo
+Dentro de nuestro programa principal
+from cajero_atm_ui import Ui_MainWindow
+
+#Y dentro de nuestro archivo UI.PY debemos tener importado el recurso
+from imagenes import MainImage_rc
